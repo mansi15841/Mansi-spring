@@ -18,6 +18,40 @@
 	<property name="gender" value = "female"/>
 	<property name="salary" value = "1000000"/>
 	<property name="address" ref = "add1"/>
+	<property name = "list">
+		<list>
+		<value>22</value>
+		<value>22</value>
+		<value>23</value>
+		<value>24</value>
+		<value>25</value>
+		<value>26</value>
+		<value>27</value>
+		<value>28</value>
+		</list>
+	</property>
+	<property name = "set">
+		<set>
+		<value>21</value>
+		<value>23</value>
+		<value>23</value>
+		<value>24</value>
+		<value>25</value>
+		<value>26</value>
+		<value>27</value>
+		<value>28</value>
+		</set>
+	</property>
+	<property name="map">
+		<map>
+		<entry key="1" value="Mansi"/>
+		<entry key="1" value="Mansi"/>
+		<entry key="2" value="Saloni"/>
+		<entry key="3" value="Riya"/>
+		<entry key="4" value="Hello"/>
+		<entry key="4" value="world"/>
+		</map>
+	</property>
 	</bean>
 	
 	<bean name = "add2" class="com.learning.model.Address">
@@ -31,6 +65,40 @@
 	<constructor-arg name="gender" value = "female"/>
 	<constructor-arg name="salary" value = "1000000"/>
 	<constructor-arg name="address" ref = "add2"/>
+	<constructor-arg name = "list">
+		<list>
+		<value>22</value>
+		<value>22</value>
+		<value>23</value>
+		<value>24</value>
+		<value>25</value>
+		<value>26</value>
+		<value>27</value>
+		<value>28</value>
+		</list>
+	</constructor-arg>
+	<constructor-arg name = "set">
+		<set>
+		<value>21</value>
+		<value>23</value>
+		<value>23</value>
+		<value>24</value>
+		<value>25</value>
+		<value>26</value>
+		<value>27</value>
+		<value>28</value>
+		</set>
+	</constructor-arg>
+	<constructor-arg name="map">
+		<map>
+		<entry key="1" value="Mansi"/>
+		<entry key="1" value="Mansi"/>
+		<entry key="2" value="Saloni"/>
+		<entry key="3" value="Riya"/>
+		<entry key="4" value="Hello"/>
+		<entry key="4" value="world"/>
+		</map>
+	</constructor-arg>
 	</bean>
 	
 
