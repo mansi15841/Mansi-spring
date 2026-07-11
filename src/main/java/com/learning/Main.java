@@ -8,14 +8,22 @@ import com.learning.model.Employee;
 public class Main {
 	
 	public static void main(String args[]) {
-		ApplicationContext ioc = new ClassPathXmlApplicationContext("application-context.xml");
+		ApplicationContext ioc = new ClassPathXmlApplicationContext("inner-bean.xml");
 		
-//		Employee bean = ioc.getBean("emp1",Employee.class);
+		Employee bean = ioc.getBean("emp1",Employee.class);
+		
+		System.out.println(bean);
+		
+//		Employee bean1 = ioc.getBean("emp1",Employee.class);
 //		
-//		System.out.println(bean);
+//		System.out.println(bean1);
+//		
+//		Employee bean2 = ioc.getBean("emp1",Employee.class);
+//		
+//		System.out.println(bean2);
 		
-		Employee bean2 = ioc.getBean("emp2",Employee.class);
-		
-		System.out.println(bean2);
+//		Employee bean2 = ioc.getBean("emp2",Employee.class);
+//		
+//		System.out.println(bean2);
 	}
 }
