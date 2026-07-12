@@ -1,29 +1,28 @@
 package com.learning;
 
+import java.util.List;
+
 import org.springframework.context.ApplicationContext;
 import org.springframework.context.support.ClassPathXmlApplicationContext;
 
+import com.learning.dao.EmployeeDao;
 import com.learning.model.Employee;
 
 public class Main {
 	
 	public static void main(String args[]) {
-		ApplicationContext ioc = new ClassPathXmlApplicationContext("inner-bean.xml");
+		ApplicationContext ioc = new ClassPathXmlApplicationContext("application-context.xml");
 		
-		Employee bean = ioc.getBean("emp1",Employee.class);
+		EmployeeDao edao = ioc.getBean("edao",EmployeeDao.class);
+		Employee emp = new Employee(2,"Mansi","female",50000);
 		
-		System.out.println(bean);
+//		edao.saveEmployee(emp);
 		
-//		Employee bean1 = ioc.getBean("emp1",Employee.class);
-//		
-//		System.out.println(bean1);
-//		
-//		Employee bean2 = ioc.getBean("emp1",Employee.class);
-//		
-//		System.out.println(bean2);
+//		edao.DeleteEmployee(3);
 		
-//		Employee bean2 = ioc.getBean("emp2",Employee.class);
-//		
-//		System.out.println(bean2);
+		edao.UpdateEmployee(emp);
+		
+		List<Employee> allEmp = edao.getallEmp();
+		System.out.println(allEmp);
 	}
 }
